@@ -1,0 +1,19 @@
+
+.research-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.research-card {
+  padding:18px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  background:#f7f9fc;
+  text-decoration:none;
+  color:#111;
+}
+
+.research-card:hover {
+  background:#eef4ff;
+}
